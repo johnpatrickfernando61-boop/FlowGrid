@@ -1,0 +1,6 @@
+{
+  "name": "FlowGrid — Task & Workflow Management System",
+  "description": "Centralized Task & Workflow Management System featuring Helpdesk Ticketing, Project Task Scheduling, Clinic Appointment Queuing, and interactive Data Structures & Algorithms visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
